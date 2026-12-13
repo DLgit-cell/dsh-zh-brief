@@ -1,9 +1,9 @@
 // Generated with build.mjs. Edit brief.js or market.js instead.
-window.__ModuleLoader__.load({id:'@local/dsh-zh-brief',factory(){
+window.__ModuleLoader__.load({id:'dsh-zh-brief',factory(){
 'use strict';
 // Shared by the Host and the generated browser entry. All input is display text.
 const hand = new Map(Object.entries({
-  '@local/dsh-zh-brief':'在插件市场和已安装列表中，用一句中文说明插件的用途',
+  'dsh-zh-brief':'在插件市场和已安装列表中，用一句中文说明插件的用途',
   'dshmarket':'浏览、搜索、安装和更新社区插件',
   'dsh-progress-rules':'让 AI 定期汇报长任务进度，遇到关键疑问先向你确认',
   '@adamaik/dsh-better-display':'折叠思考和工具调用，让对话中的正文更好读',

@@ -14,7 +14,7 @@ function dictionary() {
   return lookup;
 }
 export function localizeBundle(bundle) {
-  if (!bundle?.installed || bundle.official || typeof bundle.name!=='string' || bundle.name==='@local/dsh-zh-brief') return bundle;
+  if (!bundle?.installed || bundle.official || typeof bundle.name!=='string' || bundle.name==='dsh-zh-brief') return bundle;
   const old=bundle.meta?.description;
   const localized=old && typeof old==='object' ? old : {};
   const en=localized.en || (typeof old==='string' ? old : bundle.description) || '';

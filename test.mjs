@@ -11,7 +11,7 @@ const path='/app/dsh-market/';
 const packet = {page:0,pages:2,snapshot:'abc',registry:{plugins:[{name:'alpha',npm:'alpha',description:{en:'Search for a command.',zh:'在对话窗口中搜索命令。支持模糊匹配。'}},{name:'dsh-progress-rules',description:{en:'Provide progress updates.'}}]}};
 test('bundle metadata and compressed index',()=>{
   const p=JSON.parse(readFileSync(url('package.json')));
-  assert.equal(p.name,'@local/dsh-zh-brief');
+  assert.equal(p.name,'dsh-zh-brief');
   for(const file of [...Object.values(p.exports),p.dsh.bundle.patch,...p.files]) assert.ok(file.includes('*')||existsSync(url(file)),file);
   for(const lang of ['zh','en']) assert.ok(JSON.parse(readFileSync(url('locale/'+lang+'.json'))).meta.description);
   assert.ok(new Map(JSON.parse(gunzipSync(readFileSync(url('catalog.json.gz'))))).size>10000);

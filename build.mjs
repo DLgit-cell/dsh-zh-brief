@@ -22,7 +22,7 @@ if (process.argv[2]) {
 }
 const compressed=readFileSync(file('catalog.json.gz')).toString('base64');
 writeFileSync(file('client.js'),`// Generated with build.mjs. Edit brief.js or market.js instead.
-window.__ModuleLoader__.load({id:'@local/dsh-zh-brief',factory(){
+window.__ModuleLoader__.load({id:'dsh-zh-brief',factory(){
 'use strict';
 ${inline('brief.js')}
 ${inline('market.js')}

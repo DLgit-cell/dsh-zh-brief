@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-zh-brief",
+  "name": "dsh-zh-brief",
   "version": "1.0.0",
   "description": "在插件市场和已安装列表中，用一句中文说明插件的用途。",
   "private": true,
